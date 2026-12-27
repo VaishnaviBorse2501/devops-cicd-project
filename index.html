@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Automated Web Application Deployment using CI/CD, GitHub Actions and Docker.">
+    <title>DevOpsFlow | Deployment Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="brand">
+            <span class="brand-icon">D</span>
+            <span>DevOps<span class="brand-light">Flow</span></span>
+        </a>
+
+        <nav>
+            <a href="#overview">Overview</a>
+            <a href="#pipeline">Pipeline</a>
+            <a href="#deployment">Deployment</a>
+        </nav>
+
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            System Online
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome-section" id="overview">
+            <div>
+                <p class="eyebrow">DEVOPS CONTROL CENTER</p>
+                <h1>Deployment Dashboard</h1>
+                <p class="subtitle">
+                    Monitor your application, automation and deployment workflow.
+                </p>
+            </div>
+
+            <button class="primary-btn" id="deployBtn">
+                <span>↗</span> Simulate Deployment
+            </button>
+        </section>
+
+        <section class="stats-grid">
+            <article class="stat-card">
+                <p>Total Deployments</p>
+                <h2 id="deploymentCount">12</h2>
+                <span class="stat-note">Application activity</span>
+            </article>
+
+            <article class="stat-card">
+                <p>Successful Builds</p>
+                <h2>10</h2>
+                <span class="stat-note success-text">Builds completed</span>
+            </article>
+
+            <article class="stat-card">
+                <p>Failed Builds</p>
+                <h2>2</h2>
+                <span class="stat-note danger-text">Requires attention</span>
+            </article>
+
+            <article class="stat-card">
+                <p>Deployment Status</p>
+                <h2 class="live-text" id="deploymentStatus">Ready</h2>
+                <span class="stat-note">Local demo environment</span>
+            </article>
+        </section>
+
+        <section class="content-grid">
+
+            <article class="panel" id="pipeline">
+                <div class="panel-heading">
+                    <div>
+                        <h2>CI/CD Pipeline</h2>
+                        <p>Automated workflow stages</p>
+                    </div>
+                    <span class="tag">DEMO</span>
+                </div>
+
+                <div class="pipeline-list">
+                    <div class="pipeline-item">
+                        <span class="stage-icon">✓</span>
+                        <div><strong>Source Code</strong><small>Code repository</small></div>
+                        <span class="stage-status">Ready</span>
+                    </div>
+
+                    <div class="pipeline-item">
+                        <span class="stage-icon">✓</span>
+                        <div><strong>Build</strong><small>Application preparation</small></div>
+                        <span class="stage-status">Ready</span>
+                    </div>
+
+                    <div class="pipeline-item">
+                        <span class="stage-icon">✓</span>
+                        <div><strong>Test</strong><small>Automated testing</small></div>
+                        <span class="stage-status">Ready</span>
+                    </div>
+
+                    <div class="pipeline-item">
+                        <span class="stage-icon">◷</span>
+                        <div><strong>Deploy</strong><small>Application deployment</small></div>
+                        <span class="stage-status pending">Pending</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="panel" id="deployment">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Deployment Information</h2>
+                        <p>Project environment details</p>
+                    </div>
+                </div>
+
+                <div class="info-list">
+                    <div><span>Project</span><strong>DevOpsFlow</strong></div>
+                    <div><span>Version</span><strong>1.0.0</strong></div>
+                    <div><span>Source Control</span><strong>Git / GitHub</strong></div>
+                    <div><span>Containerization</span><strong>Docker</strong></div>
+                    <div><span>Automation</span><strong>GitHub Actions</strong></div>
+                    <div><span>Environment</span><strong>Development</strong></div>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="panel activity-panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Recent Activity</h2>
+                    <p>Latest application events</p>
+                </div>
+            </div>
+
+            <div id="activityLog" class="activity-log">
+                <p><span class="activity-dot"></span> Application dashboard initialized.</p>
+                <p><span class="activity-dot"></span> Local environment is ready.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 DevOpsFlow · Automated Web Application Deployment</p>
+            <p>Built with HTML, CSS, JavaScript & Docker</p>
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+
+{
+  "name": "devops-cicd-project",
+  "version": "1.0.0",
+  "description": "Automated Web Application Deployment using CI/CD and Docker",
+  "main": "js/script.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "devops",
+    "cicd",
+    "docker",
+    "github-actions",
+    "automation"
+  ],
+  "author": "Developer",
+  "license": "MIT"
+}
